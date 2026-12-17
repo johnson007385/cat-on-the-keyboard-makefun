@@ -234,6 +234,10 @@ def draw():
         for i in range(n):
             keycap(cv, x0 + step * (i + 0.5), ry, step - 12, rh)
 
+    # soft shadow grounding the cat on the keyboard slab
+    cv.ellipse(345, 908, 268, 44, (38, 42, 58))
+    cv.ellipse(345, 902, 238, 36, (44, 50, 68))
+
     # --- tail curling up beside the monitor -------------------------------
     for (x1, y1, x2, y2) in [(528, 796, 606, 724), (606, 724, 622, 626),
                              (622, 626, 596, 548)]:
